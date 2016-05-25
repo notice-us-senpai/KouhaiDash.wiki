@@ -13,11 +13,17 @@ http://www.ubuntuupdates.org/ppa/google_chrome
 Sublime 3 for Ubuntu
 http://www.ubuntuupdates.org/ppa/sublime_text_3
 
+Deployment with Heroku
+https://devcenter.heroku.com/articles/getting-started-with-rails4
+
 Login System
 https://www.railstutorial.org/book
 
 Environment Variables in Rails
 http://railsapps.github.io/rails-environment-variables.html
+
+Configure environment variables in Heroku
+https://devcenter.heroku.com/articles/config-vars
 
 Google Calendar API
 http://readysteadycode.com/howto-access-the-google-calendar-api-with-ruby
@@ -25,14 +31,11 @@ http://readysteadycode.com/howto-access-the-google-calendar-api-with-ruby
 Import Bootstrap without gem
 http://stackoverflow.com/questions/18371318/installing-bootstrap-3-on-rails-app
 
+Sidebar
+http://startbootstrap.com/template-overviews/simple-sidebar/
+
 Colours
 http://www.w3schools.com/html/html_colors.asp
 
 Fonts
 https://www.google.com/fonts
-
-Sidebar
-http://startbootstrap.com/template-overviews/simple-sidebar/
-
-Deployment with Heroku
-https://devcenter.heroku.com/articles/getting-started-with-rails4
