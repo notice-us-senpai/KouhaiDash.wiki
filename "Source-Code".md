@@ -1,0 +1,38 @@
+Create bootable Linux USB
+http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/
+
+Rails Workshop (including set-up, brought to you by yours truly)
+https://goo.gl/386w1F
+
+Set up Rails in Xenial Xerus
+https://gorails.com/setup/ubuntu/16.04
+
+Google Chrome for Ubuntu
+http://www.ubuntuupdates.org/ppa/google_chrome
+
+Sublime 3 for Ubuntu
+http://www.ubuntuupdates.org/ppa/sublime_text_3
+
+Login System
+https://www.railstutorial.org/book
+
+Environment Variables in Rails
+http://railsapps.github.io/rails-environment-variables.html
+
+Google Calendar API
+http://readysteadycode.com/howto-access-the-google-calendar-api-with-ruby
+
+Import Bootstrap without gem
+http://stackoverflow.com/questions/18371318/installing-bootstrap-3-on-rails-app
+
+Colours
+http://www.w3schools.com/html/html_colors.asp
+
+Fonts
+https://www.google.com/fonts
+
+Sidebar
+http://startbootstrap.com/template-overviews/simple-sidebar/
+
+Deployment with Heroku
+https://devcenter.heroku.com/articles/getting-started-with-rails4
