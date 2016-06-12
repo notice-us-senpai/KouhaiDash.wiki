@@ -19,6 +19,9 @@ https://devcenter.heroku.com/articles/getting-started-with-rails4
 Login System
 https://www.railstutorial.org/book
 
+Upload System
+http://code.tutsplus.com/tutorials/rails-image-upload-using-carrierwave-in-a-rails-app--cms-25183
+
 Environment Variables in Rails
 http://railsapps.github.io/rails-environment-variables.html
 
