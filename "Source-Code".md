@@ -45,3 +45,6 @@ http://www.w3schools.com/html/html_colors.asp
 
 Fonts
 https://www.google.com/fonts
+
+DateTime in Rails
+http://rorguide.blogspot.sg/2011/02/date-time-formats-in-ruby-on-rails.html
